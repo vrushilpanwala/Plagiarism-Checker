@@ -1,0 +1,3 @@
+Machine learning helps computers learn from data. 
+Deep learning is a branch of machine learning. 
+Data science also uses machine learning techniques to analyze information.

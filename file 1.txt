@@ -1,0 +1,3 @@
+Data science is an exciting field. 
+Data scientists analyze data to find patterns and build models. 
+Machine learning is a key part of data science.
